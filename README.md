@@ -103,7 +103,7 @@ curl.exe -X POST http://127.0.0.1:8000/screen `
 curl -X POST http://127.0.0.1:8000/screen/json \
   -H "Content-Type: application/json" \
   -d '{
-    "job_description": "Role: AI & Python Intern. Required: Python, FastAPI, REST APIs, LLM APIs, NLP, TF-IDF, Git, Docker, SQL.",
+    "job_description": "Role: Python & Applied AI Engineer. Required: Python, FastAPI, REST APIs, LLM APIs, NLP, TF-IDF, Git, Docker, SQL.",
     "resume_text": "Python developer experienced with FastAPI, REST APIs, NLP, TF-IDF, Scikit-learn, LLM APIs, and Git.",
     "force_fallback": true
   }'

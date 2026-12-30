@@ -111,9 +111,9 @@ SKILL_TAXONOMY: dict[str, list[str]] = {
 
 
 def _compile_alias_pattern(alias: str) -> re.Pattern[str]:
-    """Build a word-boundary-safe regex handling punctuation like C++, Node.js, CI/CD."""
+    """Build a boundary-safe regex handling C++, Node.js, CI/CD without matching .js inside Node.js."""
     escaped = re.escape(alias)
-    return re.compile(rf"(?<![A-Za-z0-9_]){escaped}(?![A-Za-z0-9_])", re.IGNORECASE)
+    return re.compile(rf"(?<![A-Za-z0-9_.]){escaped}(?![A-Za-z0-9_])", re.IGNORECASE)
 
 
 _COMPILED_SKILLS: dict[str, list[re.Pattern[str]]] = {
