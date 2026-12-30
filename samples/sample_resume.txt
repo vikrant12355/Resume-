@@ -1,0 +1,21 @@
+Aarav Mehta
+B.Tech Computer Science | Python & Applied AI Developer
+Email: aarav.mehta@example.com | GitHub: github.com/aaravmehta
+
+Summary:
+Final-year Computer Science student focused on building reliable Python backend services, REST APIs, and practical NLP/LLM applications.
+
+Technical Skills:
+- Languages & Frameworks: Python, FastAPI, Pydantic
+- AI & NLP: LLM APIs (Gemini, OpenAI), NLP, TF-IDF, Scikit-learn, Prompt Engineering
+- Backend & Tooling: REST APIs, Git, GitHub, Pytest
+
+Projects:
+1. AI Resume Screener Mini API
+   - Built a modular FastAPI service that accepts resume uploads and scores candidate fit against job descriptions.
+   - Integrated Gemini structured JSON outputs with an automatic local TF-IDF fallback using Scikit-learn.
+   - Added automated endpoint and validation tests using Pytest and managed version control with Git.
+
+2. Technical Support FAQ Assistant
+   - Created a lightweight NLP search endpoint exposing REST APIs to match user questions against documentation.
+   - Improved answer relevance by combining TF-IDF keyword retrieval with prompt engineering for LLM APIs.
